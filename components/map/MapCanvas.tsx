@@ -25,7 +25,8 @@ import CustomEdge from './CustomEdge';
 import NodeModal from '@/components/modals/NodeModal';
 import DiagnosisPanel from './DiagnosisPanel';
 import MixedModePanel from './MixedModePanel';
-import { Plus, Sparkles, Users, RotateCcw } from 'lucide-react';
+import { Plus, Sparkles, Users, RotateCcw, HelpCircle, Home, BookOpen } from 'lucide-react';
+import Link from 'next/link';
 import { diagnose } from '@/lib/diagnosis';
 import { getZoneScores } from '@/lib/diagnosis';
 
@@ -195,6 +196,17 @@ function MapFlow() {
           <span className="text-[11px] text-slate-400 bg-slate-50 px-2 py-0.5 rounded-full">
             {storeNodes.length}個の声
           </span>
+          <div className="flex items-center gap-1 border-l border-slate-100 pl-3">
+            <Link href="/" className="flex items-center gap-1 text-[11px] text-slate-400 hover:text-violet-500 transition px-1.5 py-1 rounded-lg hover:bg-violet-50">
+              <Home size={11} />ホーム
+            </Link>
+            <Link href="/logs" className="flex items-center gap-1 text-[11px] text-slate-400 hover:text-violet-500 transition px-1.5 py-1 rounded-lg hover:bg-violet-50">
+              <BookOpen size={11} />ログ
+            </Link>
+            <Link href="/guide" className="flex items-center gap-1 text-[11px] text-slate-400 hover:text-violet-500 transition px-1.5 py-1 rounded-lg hover:bg-violet-50">
+              <HelpCircle size={11} />使い方
+            </Link>
+          </div>
         </div>
       </div>
 

@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { useMindMapStore } from '@/store/mindMapStore';
-import { Map, BookOpen, Plus, ChevronRight } from 'lucide-react';
+import { Map, BookOpen, Plus, ChevronRight, HelpCircle } from 'lucide-react';
 
 function formatDate(iso: string) {
   const d = new Date(iso);
@@ -30,6 +30,9 @@ export default function HomePage() {
           </Link>
           <Link href="/logs" className="flex items-center gap-1.5 text-xs text-slate-500 hover:text-violet-600 transition px-3 py-1.5 rounded-lg hover:bg-violet-50">
             <BookOpen size={13} />ログ
+          </Link>
+          <Link href="/guide" className="flex items-center gap-1.5 text-xs text-slate-500 hover:text-violet-600 transition px-3 py-1.5 rounded-lg hover:bg-violet-50">
+            <HelpCircle size={13} />使い方
           </Link>
         </div>
       </nav>

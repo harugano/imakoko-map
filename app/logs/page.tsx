@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useMindMapStore } from '@/store/mindMapStore';
 import { ReflectionLog } from '@/types';
-import { Home, Map, Trash2, ChevronDown, ChevronUp } from 'lucide-react';
+import { Home, Map, Trash2, ChevronDown, ChevronUp, HelpCircle } from 'lucide-react';
 import { useState } from 'react';
 
 function formatDate(iso: string) {
@@ -136,6 +136,9 @@ export default function LogsPage() {
           </Link>
           <Link href="/map" className="flex items-center gap-1.5 text-xs text-slate-500 hover:text-violet-600 transition px-3 py-1.5 rounded-lg hover:bg-violet-50">
             <Map size={13} />マップ
+          </Link>
+          <Link href="/guide" className="flex items-center gap-1.5 text-xs text-slate-500 hover:text-violet-600 transition px-3 py-1.5 rounded-lg hover:bg-violet-50">
+            <HelpCircle size={13} />使い方
           </Link>
         </div>
       </nav>
